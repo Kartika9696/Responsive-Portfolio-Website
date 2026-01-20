@@ -1,0 +1,75 @@
+/* General Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+html { scroll-behavior: smooth; }
+body { line-height: 1.6; color: #333; }
+
+.container { padding: 4rem 10%; }
+.bg-light { background: #f4f4f4; padding: 4rem 10%; }
+.section-title { text-align: center; margin-bottom: 2rem; font-size: 2rem; }
+
+/* Navbar */
+.navbar {
+    display: flex; 
+    justify-content: space-between; 
+    padding: 1rem 10%; 
+    background: #fff;
+    position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.nav-links { display: flex; list-style: none; }
+.nav-links li { margin-left: 20px; }
+.nav-links a { text-decoration: none; color: #333; font-weight: bold; }
+
+/* Hero */
+.hero {
+    height: 80vh;
+    display: flex; flex-direction: column;
+    justify-content: center; align-items: center;
+    background: #2d3436; color: white; text-align: center;
+}
+.highlight { color: #00cec9; }
+.btn { 
+    margin-top: 20px; padding: 10px 25px; 
+    background: #00cec9; color: white; 
+    text-decoration: none; border-radius: 5px; 
+}
+
+/* Project Grid (Responsive) */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+.project-card { border: 1px solid #ddd; padding: 15px; border-radius: 8px; transition: 0.3s; }
+.project-card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+.project-img {
+    width: 100%;       /* Makes the image fit the card width */
+    height: 180px;      /* Keeps all images the same height */
+    object-fit: cover;  /* Crops the image perfectly so it isn't stretched */
+    display: block;     /* Removes weird spacing at the bottom */
+    border-radius: 4px;
+}
+/* Skills */
+.skills-flex { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.skill-badge { background: #2d3436; color: white; padding: 8px 15px; border-radius: 20px; }
+
+/* Contact Form */
+.contact-form { display: flex; flex-direction: column; max-width: 500px; margin: 0 auto; gap: 10px; }
+.contact-form input, .contact-form textarea { padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    border-color: #00cec9; /* Matches your teal highlight color */
+}
+
+.skill-badge {
+    transition: background 0.3s;
+    cursor: default;
+}
+
+.skill-badge:hover {
+    background: #00cec9;
+}
